@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "product": "TongGan",
+  "version": "1.0.0",
+  "identifier": "zone.qoder.tonggan",
+  "built_at": "2026-12-15T17:21:43.618Z",
+  "target": "windows-x64",
+  "webview2_modes": [
+    "online"
+  ],
+  "signing": {
+    "status": "NotSigned",
+    "authenticode_verified": false,
+    "note": "Unsigned development build; SmartScreen warnings are expected."
+  },
+  "source_digest": {
+    "algorithm": "sha256",
+    "sha256": "5781340bb65db5a65d81809c2b0014ee5ab78cddc4bb026320b6ea64c1cf314e",
+    "file_count": 627
+  },
+  "provenance": "release-provenance.json",
+  "acceptance_summary": {
+    "status": "not_run",
+    "note": "Run v10_release_acceptance.py after packaging."
+  },
+  "artifacts": [
+    {
+      "kind": "license",
+      "path": "licenses/liblouis-NOTICE.md",
+      "size": 1272,
+      "sha256": "6e692b5c5b38b6ac3a8bf39a6b4303696dfc525866c8ba76fdf499a2ac70ded3",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "license",
+      "path": "licenses/tessdata-NOTICE.md",
+      "size": 614,
+      "sha256": "e3ec2ab0d19814b71746b1db813d937723ee8544c123db8a57f48212421744ea",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "license",
+      "path": "licenses/tesseract-LICENSE.txt",
+      "size": 11358,
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "license",
+      "path": "licenses/tesseract-NOTICE.md",
+      "size": 1149,
+      "sha256": "59a996b013fe087c251c9a19ebceee3d8f44077a660a4a3e5adffa0e1f925a4b",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "document",
+      "path": "README.md",
+      "size": 9126,
+      "sha256": "76d0921ec095557bfeff0252036af9b715121180ce3d2e01c40c3abf5c97ffdc",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "provenance",
+      "path": "release-provenance.json",
+      "size": 839,
+      "sha256": "f5e25695656cb271982681733c25a950dc14ca26b28cf6708d88e7e757c70899",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "document",
+      "path": "THIRD-PARTY-NOTICES.md",
+      "size": 102772,
+      "sha256": "0e1ef51fd2f29cb6d73b6015dfc5c671a4b1dffe51bdcf61c61306b4935af0e2",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "nsis_installer",
+      "path": "tonggan-desktop-1.0.0-online-setup.exe",
+      "size": 28002108,
+      "sha256": "8e48c7b1d525231632401ffd7885b5b76eeee42c12bab50bcf56591016bae08d",
+      "target": "windows-x64",
+      "webview2_mode": "online",
+      "signing_status": "NotSigned"
+    },
+    {
+      "kind": "setup_zip",
+      "path": "tonggan-desktop-windows-setup.zip",
+      "size": 28026468,
+      "sha256": "c1440d230ea410dacced72fa6d10fb7a85e6053fdf8a24e39995440d96d1144c",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "portable_zip",
+      "path": "tonggan-desktop-windows.zip",
+      "size": 28536489,
+      "sha256": "d4025f479c0161e3f9693ef7b0830042fb43852685c82ac15ae93bb3bc95498d",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    },
+    {
+      "kind": "portable_exe",
+      "path": "tonggan-desktop.exe",
+      "size": 34642944,
+      "sha256": "f451eddf2fa0fc0ab2ac3f202d5e35a46c38705b07056f1ac5f44dd1e651b873",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotSigned"
+    },
+    {
+      "kind": "nvda_addon",
+      "path": "tongganBridge-0.1.0.nvda-addon",
+      "size": 5592,
+      "sha256": "e0f1edd9d4cd14b2bc15b85feceb63c0e24ebbd846765dfa4a1c430f7f4ad505",
+      "target": "windows-x64",
+      "webview2_mode": null,
+      "signing_status": "NotApplicable"
+    }
+  ]
+}

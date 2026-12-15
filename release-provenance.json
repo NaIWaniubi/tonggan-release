@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "product": "TongGan",
+  "version": "1.0.0",
+  "identifier": "zone.qoder.tonggan",
+  "target": "windows-x64",
+  "built_at": "2026-12-15T17:21:24.464Z",
+  "source_digest": {
+    "algorithm": "sha256",
+    "sha256": "5781340bb65db5a65d81809c2b0014ee5ab78cddc4bb026320b6ea64c1cf314e",
+    "file_count": 627
+  },
+  "artifacts": {
+    "portable_exe": {
+      "sha256": "f451eddf2fa0fc0ab2ac3f202d5e35a46c38705b07056f1ac5f44dd1e651b873",
+      "size": 34642944
+    },
+    "nsis_online": {
+      "sha256": "8e48c7b1d525231632401ffd7885b5b76eeee42c12bab50bcf56591016bae08d",
+      "size": 28002108
+    }
+  },
+  "nsis_embedded_exe_equality": {
+    "online": {
+      "status": "not_checked",
+      "reason": "7-Zip not available; provenance binding is required"
+    },
+    "offline": {
+      "status": "not_applicable"
+    }
+  }
+}

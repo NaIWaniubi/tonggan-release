@@ -3,7 +3,7 @@
   "product": "TongGan",
   "version": "1.0.0",
   "identifier": "zone.qoder.tonggan",
-  "built_at": "2026-12-15T17:21:43.618Z",
+  "built_at": "2026-12-15T17:48:36.375Z",
   "target": "windows-x64",
   "webview2_modes": [
     "online"
@@ -15,7 +15,7 @@
   },
   "source_digest": {
     "algorithm": "sha256",
-    "sha256": "5781340bb65db5a65d81809c2b0014ee5ab78cddc4bb026320b6ea64c1cf314e",
+    "sha256": "8db227f4fc805c31f8b0bbfe568dfe1782f93956682505165b7ea8fd70a98539",
     "file_count": 627
   },
   "provenance": "release-provenance.json",
@@ -73,7 +73,7 @@
       "kind": "provenance",
       "path": "release-provenance.json",
       "size": 839,
-      "sha256": "f5e25695656cb271982681733c25a950dc14ca26b28cf6708d88e7e757c70899",
+      "sha256": "cb034b3d1c256e110f3fe14092362605884448859203c4438463895d0d123d70",
       "target": "windows-x64",
       "webview2_mode": null,
       "signing_status": "NotApplicable"
@@ -90,8 +90,8 @@
     {
       "kind": "nsis_installer",
       "path": "tonggan-desktop-1.0.0-online-setup.exe",
-      "size": 28002108,
-      "sha256": "8e48c7b1d525231632401ffd7885b5b76eeee42c12bab50bcf56591016bae08d",
+      "size": 28000954,
+      "sha256": "4b587d8b11513a01fac23d26c2eb85771b5173dab5cbe0e5d4880189eaac3ca7",
       "target": "windows-x64",
       "webview2_mode": "online",
       "signing_status": "NotSigned"
@@ -99,8 +99,8 @@
     {
       "kind": "setup_zip",
       "path": "tonggan-desktop-windows-setup.zip",
-      "size": 28026468,
-      "sha256": "c1440d230ea410dacced72fa6d10fb7a85e6053fdf8a24e39995440d96d1144c",
+      "size": 28025312,
+      "sha256": "fc1cac0ff01468cc02b6ee48255f44a35426dde917cd81282f7b60f3d62caeb0",
       "target": "windows-x64",
       "webview2_mode": null,
       "signing_status": "NotApplicable"
@@ -108,8 +108,8 @@
     {
       "kind": "portable_zip",
       "path": "tonggan-desktop-windows.zip",
-      "size": 28536489,
-      "sha256": "d4025f479c0161e3f9693ef7b0830042fb43852685c82ac15ae93bb3bc95498d",
+      "size": 28536488,
+      "sha256": "4e0619e27633d96da6b5e09f68a6e9f0fda5aeff94be0fa7b1f258a2aadd885b",
       "target": "windows-x64",
       "webview2_mode": null,
       "signing_status": "NotApplicable"
@@ -118,7 +118,7 @@
       "kind": "portable_exe",
       "path": "tonggan-desktop.exe",
       "size": 34642944,
-      "sha256": "f451eddf2fa0fc0ab2ac3f202d5e35a46c38705b07056f1ac5f44dd1e651b873",
+      "sha256": "ab9c034b672db37367d18f3e6ee7897b0d3a28b540d1dc5690651435a8c160ea",
       "target": "windows-x64",
       "webview2_mode": null,
       "signing_status": "NotSigned"

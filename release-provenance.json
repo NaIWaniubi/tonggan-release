@@ -4,20 +4,20 @@
   "version": "1.0.0",
   "identifier": "zone.qoder.tonggan",
   "target": "windows-x64",
-  "built_at": "2026-12-15T17:21:24.464Z",
+  "built_at": "2026-12-15T17:48:17.679Z",
   "source_digest": {
     "algorithm": "sha256",
-    "sha256": "5781340bb65db5a65d81809c2b0014ee5ab78cddc4bb026320b6ea64c1cf314e",
+    "sha256": "8db227f4fc805c31f8b0bbfe568dfe1782f93956682505165b7ea8fd70a98539",
     "file_count": 627
   },
   "artifacts": {
     "portable_exe": {
-      "sha256": "f451eddf2fa0fc0ab2ac3f202d5e35a46c38705b07056f1ac5f44dd1e651b873",
+      "sha256": "ab9c034b672db37367d18f3e6ee7897b0d3a28b540d1dc5690651435a8c160ea",
       "size": 34642944
     },
     "nsis_online": {
-      "sha256": "8e48c7b1d525231632401ffd7885b5b76eeee42c12bab50bcf56591016bae08d",
-      "size": 28002108
+      "sha256": "4b587d8b11513a01fac23d26c2eb85771b5173dab5cbe0e5d4880189eaac3ca7",
+      "size": 28000954
     }
   },
   "nsis_embedded_exe_equality": {
